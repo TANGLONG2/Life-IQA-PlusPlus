@@ -1,6 +1,6 @@
 # Life-IQA++
 
-Checkpoints, logs and source code for paper:'[Life-IQA++: Boosting Blind Image Quality Assessment via GCN-enhanced Layer Interaction and Flexible Hierarchical Expert Specialization](https://arxiv.org/abs/2511.19024)'
+Checkpoints, logs and source code for paper:'[Life-IQA++: Boosting Blind Image Quality Assessment via GCN-enhanced Layer Interaction and Flexible Hierarchical Expert Specialization](https://arxiv.org/abs/2611.25510)'
 
 
 ## Dependencies
@@ -28,14 +28,14 @@ This project use [Swanlab](https://swanlab.cn/) to log information and report. R
 If you find this project helpful in your research, please consider citing our papers:
 
 ```text
-@misc{tang2025lifeiqaboostingblindimage,
-      title={Life-IQA: Boosting Blind Image Quality Assessment through GCN-enhanced Layer Interaction and MoE-based Feature Decoupling}, 
-      author={Long Tang and Guoquan Zhen and Jie Hao and Jianbo Zhang and Huiyu Duan and Liang Yuan and Guangtao Zhai},
-      year={2025},
-      eprint={2511.19024},
+@misc{tang2026lifeiqaboostingblindimage,
+      title={Life-IQA+: Boosting Blind Image Quality Assessment via GCN-enhanced Layer Interaction and Flexible Hierarchical Expert Specialization}, 
+      author={Long Tang and Guoquan Zheng and Huiyu Duan and Jie Hao and Yucheng Zhu and Liang Yuan and Xiongkuo Min and Guangtao Zhai},
+      year={2026},
+      eprint={2611.25510},
       archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2511.19024}, 
+      primaryClass={eess.IV},
+      url={https://arxiv.org/abs/2611.25510}, 
 }
 
 ```
